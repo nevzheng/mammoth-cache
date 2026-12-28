@@ -43,7 +43,7 @@ jobs:
         if: steps.token.outputs.set == 'true'
         run: rustup toolchain install
       - if: steps.token.outputs.set == 'true'
-        uses: release-plz/action@8921286633dfa0c4020f7f30bd1c14fe19cbb10e # v0.5.142
+        uses: release-plz/action@9e6a522cd311cdbedafbbb111a9aa82d2f97f90b # v0.5.149
         with:
           command: release
         env:
@@ -60,7 +60,7 @@ jobs:
       - *checkout
       - *toolchain
       - if: steps.token.outputs.set == 'true'
-        uses: release-plz/action@8921286633dfa0c4020f7f30bd1c14fe19cbb10e # v0.5.142
+        uses: release-plz/action@9e6a522cd311cdbedafbbb111a9aa82d2f97f90b # v0.5.149
         with:
           command: release-pr
         env:
